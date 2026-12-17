@@ -210,6 +210,10 @@ section { margin: 0 0 36px; scroll-margin-top: 24px; }
   @keyframes settle { from { opacity: 0; transform: translateY(4px); } }
 }
 
+.coursework { margin: 10px 0 0; font-size: 0.9375rem; line-height: 1.4; }
+.coursework div + div { margin-top: 6px; }
+.coursework dt { font-weight: 600; }
+.coursework dd { margin: 1px 0 0; }
 .tools { display: grid; grid-template-columns: 1fr; }
 .tools dt { font-weight: 600; font-size: 0.9375rem; }
 .tools dd { margin: 2px 0 0; color: var(--label-2); font-size: 0.9375rem; line-height: 1.4; }
@@ -415,7 +419,11 @@ footer { margin: 40px 4px 0; color: var(--label-2); font-size: 0.8125rem; }
           <img class="row__icon" src="img/iiith.jpg" width="40" height="40" alt="IIIT Hyderabad">
           <div>
             <div class="row__head"><h3 class="row__title">IIIT Hyderabad</h3><span class="row__when">Jul 2026 – present</span></div>
-            <p class="row__sub">MS by Research, Computer Science and Engineering. Computer Systems Group.</p>
+            <p class="row__sub">MS by Research, Computer Science and Engineering. Computer Systems Group. CGPA 8 / 10.</p>
+            <dl class="coursework">
+              <div><dt>Monsoon 2026</dt><dd>Advanced Computer Architecture, Advanced Memory Circuits and Systems</dd></div>
+              <div><dt>Spring 2027</dt><dd>Distributed Systems, Compilers for Machine Learning, an independent study</dd></div>
+            </dl>
           </div>
         </li>
         <li class="row">
