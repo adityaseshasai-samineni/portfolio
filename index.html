@@ -335,12 +335,12 @@ footer { margin: 40px 4px 0; color: var(--label-2); font-size: 0.8125rem; }
             <div class="row__head"><h3 class="row__title">Sandisk</h3><span class="row__when">Sep 2024 – Jul 2026</span></div>
             <p class="row__sub">Bengaluru</p>
             <ul class="stacked row__body">
-              <li><strong>Design Verification Engineer 1</strong> (contract), Jul 2025 – Jul 2026. Built internal web tools and test automation for flash and SSD validation:
+              <li><strong>Design Verification Engineer 1</strong> (contract), Jul 2025 – Jul 2026. Built test automation and lab tooling for flash and SSD validation:
                 <ul class="bullets">
-                  <li>A dashboard and database for monitoring and managing lab test machines.</li>
-                  <li>End-to-end automation for storage power and performance tests.</li>
-                  <li>An early prototype applying a fine-tuned language model to storage documentation.</li>
-                  <li>Maintained validation scripts and explored virtualized test setups.</li>
+                  <li>Designed the database and Django dashboard for a fleet of 1000+ lab test machines, with live machine status, remote PowerShell commands on selected machines and one-click Windows 11 upgrades. Cut the monitor page's load time from 10 to 4 minutes.</li>
+                  <li>Automated power and performance testing for NVMe SSDs in Python, driving IOMeter, CrystalDiskMark, a Keysight power analyzer and a Pico temperature logger in one run, with SMART logs before and after.</li>
+                  <li>Fine-tuned Qwen3-4B on a dataset parsed from the NVMe specification with PyMuPDF and Tesseract OCR, for an internal assistant prototype.</li>
+                  <li>Evaluated running storage tests inside virtual machines with Hyper-V device assignment, redesigned the team's test-automation web app and removed an N+1 query from it, and maintained SD and NVMe validation scripts.</li>
                 </ul>
               </li>
               <li><strong>System Design Verification Intern</strong>, Sep 2024 – Jun 2025. Automated user-level test scenarios for flash drives and SSDs across Windows, macOS and Linux with Python and Django, and learned how NAND storage works from the inside.</li>
